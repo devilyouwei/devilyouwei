@@ -50,7 +50,7 @@ _Feb 2025 – Oct 2026 (Supervisor retained)_
 
 - **Title:** Tech Director, Supervisor
 - **Location:** Shenzhen, China; Hong Kong SAR
-- **Contributions:** As an early technical leader, led the development of two flagship products, the **CoCoWa quadruped robot** and an **AI photography robotic arm**. Secured **angel and Pre-A financing** from **top-tier investors** including **XVC**, **Meituan Strategic Investments**, **Plum Ventures**, and [**Vision Plus Capital**](https://www.visionpluscapital.com/).
+- **Contributions:** As an early technical leader, led the development of two flagship products, the **CoCoWa quadruped robot** and an **AI photography robot**. Secured **angel and Pre-A financing** from **top-tier investors** including **XVC**, **Meituan Strategic Investments**, **Plum Ventures**, and [**Vision Plus Capital**](https://www.visionpluscapital.com/).
 - **Responsibilities as Tech Director:** Led the company's AI Department, defined core technical solutions and roadmaps, and addressed deployment and runtime challenges for LLMs, VLMs, VLAs, and diverse CV models on NPU-based edge devices, including quantization, pruning, and operator-level optimization
 
 **Institute of Intelligent Computing Technology, Suzhou, CAS (IICT)**  
@@ -102,8 +102,26 @@ _Bachelor of Engineering in Software Engineering_
 
 ## Research & Projects
 
-**Robotics Project – CoCo: A Quadruped Spider-Like Robot**  
-_Started in Feb 2025 at Shenzhen Yuewa Innovation Technology Co., Ltd._
+**MobileHarness – Embodied AI Agents on iPhone**<br>
+_Nov 2026 – Present_
+
+Developing **MobileHarness**, a native iPhone framework that lets AI agents use the phone’s camera and microphone to perceive their surroundings, operate apps, and control robotic arms.
+The framework supports **full-duplex voice interaction** and **multi-agent collaboration**.
+
+- Website: <https://mobileharness.github.io/>
+- GitHub: <https://github.com/devilyouwei/MobileHarness>
+
+---
+
+**AI Photography Robot (Confidential)**<br>
+_Jan 2026 – Oct 2026, Shenzhen Yuewa Innovation Technology Co., Ltd._
+
+Built a robot that uses a robotic arm and a gimbal to take photos proactively (further details remain private).
+
+---
+
+**Robotics Project – CoCoWa: A Quadruped Spider-Like Robot**<br>
+_Feb 2025 – Oct 2026, Shenzhen Yuewa Innovation Technology Co., Ltd._
 
 Designed and developed a spider-like desktop robot for natural language interaction and **on-the-fly** actions.
 Proposed **GhostShell**, an LLM-driven streaming and concurrent embodied programming approach, featuring streaming function calls, multi-channel scheduling algorithms, and dynamic prompt trees, integrated into our robot system.
@@ -132,8 +150,8 @@ LeChat supports parsing Office files, recognizing images, interpreting semantics
 **AI for Web3 Software Engineering – Smart Contract Security Analysis**  
 _Jan 2022 – Dec 2025, Macau University of Science and Technology_
 
-Conducting research on **AI for Web3 Software Engineering (SE)**, applying deep learning to support blockchain-based application development.
-Current work focuses on **detection, repair, and generation of smart contracts**.
+Conducted research on **AI for Web3 Software Engineering (SE)**, applying deep learning to support blockchain-based application development.
+The research focused on **detection, repair, and generation of smart contracts**.
 
 - **SmartIntentNN:** Deep learning model for detecting unsafe development intents in smart contracts
 - **SmartBERT:** Pre-trained language model for smart contract representation learning
