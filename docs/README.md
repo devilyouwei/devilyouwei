@@ -164,11 +164,20 @@ The research focused on **detection, repair, and generation of smart contracts**
 **Blockchain Project – Medical and Healthcare Applications**  
 _May 2021 – Oct 2023, Institute of Intelligent Computing Technology, Suzhou, CAS_
 
-Developed **LeChain**, a consortium blockchain tailored for healthcare.
-The system builds a trusted network among hospitals, patients, insurers, and health authorities.
-Leveraging blockchain’s **immutability** and **traceability**, LeChain ensures secure and reliable medical data exchange.
+Developed **LeChain**, a consortium blockchain for commercial health insurance, and built an ecosystem of on-chain applications.
+LeChain broke down data silos by enabling trusted medical data sharing among policyholders, healthcare providers, insurers, commercial health insurance platforms, and health commissions.
+By tracking medical data transfers end to end, LeChain significantly reduced the cost of risk management and regulatory oversight.
 
-- Awarded **“2022 Jiangsu Province Blockchain Industry Development Pilot Demonstration Project”**
+**Platform usage as of April 2023**
+
+- Connected **28 hospitals and insurers** in total
+- Served **10,000 patients**
+- Processed **over 30,000 insurance claims**
+- Handled **over 1 million API calls** on the commercial health insurance platform
+
+**Project achievements**
+
+- Selected as a **2022 Jiangsu Province Blockchain Industry Development Pilot Demonstration Project**
 - Published multiple technical white papers
 - Secured **5 invention patents**
 - Incubated the startup [Suzhou Zhongke Lelian Information Technology Co., Ltd.](https://www.cas-ll.com)
@@ -182,7 +191,6 @@ Applied big data for epidemic prevention and control. Developed two core technol
 (1) **GeoHash-based regional segmentation** to quantify health and safety metrics for areas and individuals;
 (2) **Using Generic Wireless Base (GWB) technology** to reconstruct anonymous epidemic contact networks and trace transmission paths, leveraging Bluetooth, WiFi, cellular base stations, and other signals.
 
-- Supported government response during the COVID-19 pandemic
 - Published paper: **“Precise Epidemic Control based on GeoHash”** (DSA 2022)
 - Selected for **“2021 Youth Talent Support Project, Suzhou Association for Science and Technology”**
 - Secured **4 invention patents**
