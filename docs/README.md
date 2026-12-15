@@ -51,7 +51,7 @@ _Feb 2025 – Oct 2026 (Supervisor retained)_
 - **Title:** Tech Director, Supervisor
 - **Location:** Shenzhen, China; Hong Kong SAR
 - **Contributions:** As an early technical leader, led the development of two flagship products, the **CoCoWa quadruped robot** and an **AI photography robot**. Secured **angel and Pre-A financing** from **top-tier investors** including **XVC**, **Meituan Strategic Investments**, **Plum Ventures**, and [**Vision Plus Capital**](https://www.visionpluscapital.com/).
-- **Responsibilities as Tech Director:** Led the company's AI Department, defined core technical solutions and roadmaps, and addressed deployment and runtime challenges for LLMs, VLMs, VLAs, and diverse CV models on NPU-based edge devices, including quantization, pruning, and operator-level optimization
+- **Responsibilities:** Led the company's AI Department, defined core technical solutions and roadmaps, and addressed deployment and runtime challenges for LLMs, VLMs, VLAs, and diverse CV models on NPU-based edge devices, including quantization, pruning, and operator-level optimization
 
 **Institute of Intelligent Computing Technology, Suzhou, CAS (IICT)**  
 _Suzhou Branch, Institute of Computing Technology, Chinese Academy of Sciences_  
